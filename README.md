@@ -38,8 +38,8 @@ Aplicação desktop para centralizar a consulta, verificação, download e organ
 
 Pipeline local de extração de dados de PDFs digitais e digitalizados, com OCR, classificação determinística, validação, rastreabilidade e exportação para Excel.
 
-**Stack:** Python · Tesseract · pdfplumber · openpyxl  
-**Status:** código público, com testes e validação documentada.
+**Stack:** Python · Tkinter · Tesseract OCR · pdfplumber · openpyxl · PyInstaller  
+**Status:** versão 0.3.0 publicada, com interface redesenhada, 64/64 testes aprovados localmente e CI aprovado. Código-fonte e demonstração públicos.
 
 ### [PontoSync](https://github.com/gsampaio-dev/PontoSync-Showcase) — em desenvolvimento
 
