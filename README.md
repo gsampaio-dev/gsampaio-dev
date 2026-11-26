@@ -31,8 +31,8 @@ Tenho interesse em oportunidades de desenvolvimento de software, automação, en
 
 Aplicação desktop para centralizar a consulta, verificação, download e organização de faturas de energia de múltiplas unidades consumidoras. Inclui prevenção de duplicatas e testes automatizados.
 
-**Stack:** C# · .NET · WPF · Selenium  
-**Status:** fluxo operacional validado; versão 1.0 em preparação.
+**Stack:** C# · .NET Framework 4.8 · WPF · Selenium · MSTest  
+**Status:** versão 1.0.5 tagueada e empacotada; 517/517 testes aprovados na auditoria local, com build sem erros ou avisos. Showcase público atualizado.
 
 ### [Extrator de demonstrativos de aluguel](https://github.com/gsampaio-dev/rental-statement-etl)
 
