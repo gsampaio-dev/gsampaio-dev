@@ -25,7 +25,7 @@ Tenho interesse em oportunidades de desenvolvimento de software, automação, en
 | Web | Astro · Razor Pages · HTML · CSS |
 | Dados e automação | PostgreSQL · SQLite · EF Core · Tesseract OCR · Selenium · openpyxl · pdfplumber |
 | IA e processamento de linguagem | CTranslate2 · SentencePiece · faster-whisper · NLLB · LoRA |
-| Qualidade e entrega | Git · GitHub Actions · xUnit · Vitest · Playwright · Netlify |
+| Qualidade e entrega | Git · GitHub Actions · xUnit · Vitest · Playwright · Netlify · Cloudflare Pages |
 
 ## Projetos em destaque
 
@@ -59,15 +59,21 @@ Projeto pessoal experimental para tradução de legendas em português brasileir
 
 ## Soluções web — G&S Linq
 
-Demonstrações de websites comerciais com identidade visual própria, configuração reutilizável e foco em responsividade.
+### [GSLinq Web Portfolio](https://github.com/gsampaio-dev/GSLinq-Web-Portfolio)
+
+Seis demonstrações comerciais independentes, desenvolvidas para necessidades de cinco segmentos de negócio: apresentação de serviços, qualificação de contatos, catálogos e preparação de pedidos.
 
 | Projeto | Demonstração |
 | --- | --- |
 | Avéola — Odontologia | [Acessar site](https://aveola-odontologia.netlify.app/) |
 | Nótera — Odontologia | [Acessar site](https://notera-odontologia.netlify.app/) |
 | AURA — Eventos e DJs | [Acessar site](https://gs-linq-aura-dj-demo.netlify.app/) |
+| Amora Vet — Veterinária e pet shop | [Acessar site](https://amoravet.pages.dev/) |
+| EIXO — Moda e comércio | [Acessar site](https://eixo-gslinq.netlify.app/) |
+| Lume Premium — Confeitaria | [Acessar site](https://gs-linq-lume-premium.netlify.app/) |
 
-**Stack:** Astro · TypeScript · CSS · Netlify
+**Stack:** Astro · TypeScript · JavaScript · HTML · CSS · Playwright · Netlify · Cloudflare Pages  
+**Status:** portfólio público com documentação técnica e 24 capturas reais. Os seis códigos-fonte permanecem privados.
 
 As demonstrações utilizam marcas fictícias e não representam serviços ativos de terceiros.
 
