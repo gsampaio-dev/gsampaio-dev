@@ -1,142 +1,74 @@
-<p align="center">
-  <img src="./assets/profile-header.svg" alt="Guilherme Sampaio — Data Engineering, ETL and Automation" width="100%" />
-</p>
+<p align="center"><img src="./assets/profile-header.svg" alt="Guilherme Sampaio — Desenvolvimento de software, automação, dados e web" width="100%"/></p>
 
-<h1 align="center">Guilherme Sampaio</h1>
+## Sobre mim
 
-<p align="center">
-  <strong>Data Engineering • ETL • Automation • Software Engineering</strong>
-</p>
+Estudante de Ciência da Computação, com atuação prática no desenvolvimento de soluções tecnológicas sob demanda. Trabalho a partir das necessidades de cada projeto, buscando transformar processos manuais e problemas de negócio em sistemas, automações e interfaces úteis.
 
-<p align="center">
-  I like turning repetitive, messy workflows into deterministic, traceable systems.
-  <br/>
-  Currently building projects around <strong>data extraction, validation, document processing and automation</strong>.
-</p>
+Tenho interesse em oportunidades de desenvolvimento de software, automação, engenharia de dados e desenvolvimento web.
 
-<p align="center">
-  <a href="https://github.com/wolfxguiw?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
-  </a>
-  <a href="https://github.com/wolfxguiw/rental-statement-etl">
-    <img src="https://img.shields.io/badge/Data_Project-rental--statement--etl-0D1117?style=for-the-badge&logo=python&logoColor=39FF14" alt="Rental Statement ETL"/>
-  </a>
-</p>
+## Áreas de atuação
 
----
+| Área | Experiência em projetos |
+| --- | --- |
+| Desenvolvimento de software | Aplicações desktop e web, regras de negócio, APIs e persistência |
+| Automação | Integração de sistemas, processamento de documentos e rotinas operacionais |
+| Engenharia de dados | ETL, OCR, normalização, validação e exportação de dados |
+| Desenvolvimento web | Interfaces responsivas, sites comerciais, acessibilidade e publicação |
 
-## `> focus --now`
+## Tecnologias utilizadas em projetos
 
-```text
-INGEST  →  EXTRACT  →  TRANSFORM  →  VALIDATE  →  EXPORT
-               ↘ observability / traceability ↗
-```
+| Categoria | Tecnologias |
+| --- | --- |
+| Linguagens | Python · C# · TypeScript · JavaScript · SQL |
+| Software e backend | .NET · ASP.NET Core · Node.js · WPF · Tkinter |
+| Web | Astro · Razor Pages · HTML · CSS |
+| Dados e automação | SQLite · EF Core · Tesseract OCR · Selenium · openpyxl · pdfplumber |
+| Qualidade e entrega | Git · GitHub Actions · xUnit · Vitest · Playwright · Netlify |
 
-- **Data Engineering:** ETL pipelines, structured extraction and data-quality checks
-- **Automation:** replacing repetitive operational work with reliable workflows
-- **Document Processing:** PDFs, OCR fallback, normalization and validation
-- **Engineering:** deterministic rules, testing, traceability and maintainable architecture
+## Projetos em destaque
 
----
+### [TarifaSync](https://github.com/wolfxguiw/TarifaSync-Showcase)
 
-## `> stack --list`
+Aplicação desktop para centralizar a consulta, verificação, download e organização de faturas de energia de múltiplas unidades consumidoras. Inclui prevenção de duplicatas e testes automatizados.
 
-### Data & automation
+**Stack:** C# · .NET · WPF · Selenium  
+**Status:** fluxo operacional validado; versão 1.0 em preparação.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL"/>
-  <img src="https://img.shields.io/badge/ETL-0D1117?style=for-the-badge&logo=apacheairflow&logoColor=00E5FF" alt="ETL"/>
-  <img src="https://img.shields.io/badge/Excel%20Automation-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=21A366" alt="Excel Automation"/>
-  <img src="https://img.shields.io/badge/OCR-0D1117?style=for-the-badge&logo=googledocs&logoColor=7C3AED" alt="OCR"/>
-</p>
+### [Extrator de demonstrativos de aluguel](https://github.com/wolfxguiw/rental-statement-etl)
 
-### Software engineering
+Pipeline local de extração de dados de PDFs digitais e digitalizados, com OCR, classificação determinística, validação, rastreabilidade e exportação para Excel.
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt="C Sharp"/>
-  <img src="https://img.shields.io/badge/.NET-0D1117?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt=".NET"/>
-  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Testing-0D1117?style=for-the-badge&logo=pytest&logoColor=39FF14" alt="Testing"/>
-</p>
+**Stack:** Python · Tesseract · pdfplumber · openpyxl  
+**Status:** código público, com testes e validação documentada.
 
-### Tools I use in real projects
+### PontoSync — em desenvolvimento
 
-`pdfplumber` · `openpyxl` · `Pillow` · `Tesseract OCR` · `Selenium WebDriver` · `WPF` · `PyInstaller`
+Motor de processamento de jornadas e registros de ponto, com regras de domínio, configurações versionadas, cálculos temporais e testes de regressão. A aplicação web e a persistência ainda não foram implementadas.
 
----
+**Stack:** TypeScript · Node.js · Vitest  
+**Status:** motor de domínio em desenvolvimento; código privado.
 
-## `> projects --featured`
+## Soluções web — G&S Linq
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Demonstrações de websites comerciais com identidade visual própria, configuração reutilizável e foco em responsividade.
 
-### 📊 [rental-statement-etl](https://github.com/wolfxguiw/rental-statement-etl)
+| Projeto | Demonstração |
+| --- | --- |
+| Avéola — Odontologia | [Acessar site](https://aveola-odontologia.netlify.app/) |
+| Nótera — Odontologia | [Acessar site](https://notera-odontologia.netlify.app/) |
+| AURA — Eventos e DJs | [Acessar site](https://gs-linq-aura-dj-demo.netlify.app/) |
 
-Local ETL pipeline for extracting structured data from digital and scanned rental-statement PDFs.
+**Stack:** Astro · TypeScript · CSS · Netlify
 
-**Highlights**
-- native PDF extraction + local OCR fallback
-- deterministic event classification
-- normalization and data-quality validation
-- SHA-256 duplicate detection
-- traceable records and diagnostics
-- structured Excel export
+As demonstrações utilizam marcas fictícias e não representam serviços ativos de terceiros.
 
-**Stack:** Python · pdfplumber · Tesseract · openpyxl
+## Princípios de desenvolvimento
 
-</td>
-<td width="50%" valign="top">
-
-### ⚡ [TarifaSync](https://github.com/wolfxguiw/TarifaSync-Showcase)
-
-Windows application that centralizes monitoring, validation and organization of energy invoices across multiple consumer units.
-
-**Highlights**
-- authenticated session automation
-- invoice verification and classification
-- batch downloads
-- duplicate prevention
-- automated file organization
-- automated test coverage
-
-**Stack:** C# · .NET Framework · WPF · Selenium
-
-</td>
-</tr>
-</table>
+- Entender o problema antes de implementar a solução.
+- Validar dados e preservar a rastreabilidade.
+- Priorizar código organizado, testes e manutenção.
+- Automatizar tarefas repetitivas sem perder o controle sobre o processo.
 
 ---
 
-## `> engineering --principles`
-
-```text
-01. Don't invent data.
-02. Validate before trusting.
-03. Preserve traceability.
-04. Automate repetitive work.
-05. Prefer deterministic behavior.
-06. Test the ugly edge cases.
-```
-
----
-
-## `> status`
-
-```yaml
-currently:
-  direction: data engineering
-  interests:
-    - ETL and data pipelines
-    - document processing
-    - automation
-    - data quality
-    - backend engineering
-  building: practical projects that solve real workflows
-```
-
-<p align="center">
-  <sub>São Paulo, Brazil • always building, breaking, validating and rebuilding.</sub>
-</p>
+<p align="center">São Paulo, Brasil · Ciência da Computação · Inglês intermediário (B2)</p>
