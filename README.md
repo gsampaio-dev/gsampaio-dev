@@ -22,7 +22,7 @@ Tenho interesse em oportunidades de desenvolvimento de software, automação, en
 | Linguagens | Python · C# · TypeScript · JavaScript · SQL |
 | Software e backend | .NET · ASP.NET Core · Node.js · WPF · Tkinter |
 | Web | Astro · Razor Pages · HTML · CSS |
-| Dados e automação | SQLite · EF Core · Tesseract OCR · Selenium · openpyxl · pdfplumber |
+| Dados e automação | PostgreSQL · SQLite · EF Core · Tesseract OCR · Selenium · openpyxl · pdfplumber |
 | Qualidade e entrega | Git · GitHub Actions · xUnit · Vitest · Playwright · Netlify |
 
 ## Projetos em destaque
@@ -41,12 +41,12 @@ Pipeline local de extração de dados de PDFs digitais e digitalizados, com OCR,
 **Stack:** Python · Tesseract · pdfplumber · openpyxl  
 **Status:** código público, com testes e validação documentada.
 
-### PontoSync — em desenvolvimento
+### [PontoSync](https://github.com/gsampaio-dev/PontoSync-Showcase) — em desenvolvimento
 
-Motor de processamento de jornadas e registros de ponto, com regras de domínio, configurações versionadas, cálculos temporais e testes de regressão. A aplicação web e a persistência ainda não foram implementadas.
+Motor de processamento de jornadas e registros de ponto, com modelagem de domínio, registros imutáveis, configurações versionadas, tratamento de inconsistências e persistência factual em PostgreSQL parcialmente integrada.
 
-**Stack:** TypeScript · Node.js · Vitest  
-**Status:** motor de domínio em desenvolvimento; código privado.
+**Stack:** TypeScript · Node.js · PostgreSQL · Vitest  
+**Status:** motor de domínio implementado; persistência em desenvolvimento e showcase técnico público. Interface web ainda no roadmap.
 
 ## Soluções web — G&S Linq
 
