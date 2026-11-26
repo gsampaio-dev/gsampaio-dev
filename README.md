@@ -4,7 +4,7 @@
 
 Estudante de Ciência da Computação, com atuação prática no desenvolvimento de soluções tecnológicas sob demanda. Trabalho a partir das necessidades de cada projeto, buscando transformar processos manuais e problemas de negócio em sistemas, automações e interfaces úteis.
 
-Tenho interesse em oportunidades de desenvolvimento de software, automação, engenharia de dados e desenvolvimento web.
+Tenho interesse em oportunidades de desenvolvimento de software, automação, engenharia de dados, desenvolvimento web e inteligência artificial aplicada.
 
 ## Áreas de atuação
 
@@ -14,6 +14,7 @@ Tenho interesse em oportunidades de desenvolvimento de software, automação, en
 | Automação | Integração de sistemas, processamento de documentos e rotinas operacionais |
 | Engenharia de dados | ETL, OCR, normalização, validação e exportação de dados |
 | Desenvolvimento web | Interfaces responsivas, sites comerciais, acessibilidade e publicação |
+| IA aplicada e NLP | Tradução automática, inferência local, reconhecimento de fala e experimentação com ajuste de modelos |
 
 ## Tecnologias utilizadas em projetos
 
@@ -23,6 +24,7 @@ Tenho interesse em oportunidades de desenvolvimento de software, automação, en
 | Software e backend | .NET · ASP.NET Core · Node.js · WPF · Tkinter |
 | Web | Astro · Razor Pages · HTML · CSS |
 | Dados e automação | PostgreSQL · SQLite · EF Core · Tesseract OCR · Selenium · openpyxl · pdfplumber |
+| IA e processamento de linguagem | CTranslate2 · SentencePiece · faster-whisper · NLLB · LoRA |
 | Qualidade e entrega | Git · GitHub Actions · xUnit · Vitest · Playwright · Netlify |
 
 ## Projetos em destaque
@@ -47,6 +49,13 @@ Motor de processamento de jornadas e registros de ponto, com modelagem de domín
 
 **Stack:** TypeScript · Node.js · PostgreSQL · Vitest  
 **Status:** motor de domínio implementado; persistência em desenvolvimento e showcase técnico público. Interface web ainda no roadmap.
+
+### [Legenda Local](https://github.com/gsampaio-dev/LegendaLocal-Showcase) — em desenvolvimento
+
+Projeto pessoal experimental para tradução de legendas em português brasileiro no Windows. Integra leitura de transcrições por UI Automation, estabilização de texto, inferência local de modelos de tradução e ajuste experimental por LoRA.
+
+**Stack:** Python · Tkinter · CTranslate2 · SentencePiece · NLLB · faster-whisper  
+**Status:** showcase público; 166 testes aprovados no ambiente local configurado. Tradução ao vivo no overlay ainda não revalidada.
 
 ## Soluções web — G&S Linq
 
