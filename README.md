@@ -27,14 +27,14 @@ Tenho interesse em oportunidades de desenvolvimento de software, automação, en
 
 ## Projetos em destaque
 
-### [TarifaSync](https://github.com/wolfxguiw/TarifaSync-Showcase)
+### [TarifaSync](https://github.com/gsampaio-dev/TarifaSync-Showcase)
 
 Aplicação desktop para centralizar a consulta, verificação, download e organização de faturas de energia de múltiplas unidades consumidoras. Inclui prevenção de duplicatas e testes automatizados.
 
 **Stack:** C# · .NET · WPF · Selenium  
 **Status:** fluxo operacional validado; versão 1.0 em preparação.
 
-### [Extrator de demonstrativos de aluguel](https://github.com/wolfxguiw/rental-statement-etl)
+### [Extrator de demonstrativos de aluguel](https://github.com/gsampaio-dev/rental-statement-etl)
 
 Pipeline local de extração de dados de PDFs digitais e digitalizados, com OCR, classificação determinística, validação, rastreabilidade e exportação para Excel.
 
