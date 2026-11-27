@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Estudante de Ciência da Computação, com atuação prática em projetos independentes de desenvolvimento de software e automação de processos.
+Sou estudante de Ciência da Computação, com atuação prática em projetos independentes de desenvolvimento de software e automação de processos.
 
 Meu trabalho parte da identificação de ineficiências e necessidades reais: investigo o problema, estudo alternativas, defino requisitos e desenvolvo soluções adequadas a cada contexto. Os projetos envolvem aplicações desktop e web, integração de sistemas e processamento de dados.
 
@@ -19,7 +19,7 @@ Tenho interesse em prestação de serviços por projeto e oportunidades de está
 | [GSLinq Web Portfolio](https://github.com/gsampaio-dev/GSLinq-Web-Portfolio) | Seis demonstrações comerciais em cinco segmentos, com componentes reutilizáveis, catálogos, formulários, responsividade e documentação técnica. |
 | [Legenda Local](https://github.com/gsampaio-dev/LegendaLocal-Showcase) | Projeto experimental de tradução de legendas no Windows, com processamento textual e inferência local de modelos. 166 testes no ambiente configurado; tradução ao vivo no overlay ainda não revalidada. |
 
-As evidências, o escopo das validações e as limitações de cada projeto estão documentados nos respectivos repositórios. A maioria dos códigos-fonte permanece privada.
+Documento as evidências, o escopo das validações e as limitações nos respectivos repositórios. Mantenho a maioria dos códigos-fonte privados.
 
 ## Áreas de atuação
 
@@ -42,11 +42,9 @@ As evidências, o escopo das validações e as limitações de cada projeto est�
 | IA aplicada | CTranslate2 · SentencePiece · faster-whisper · NLLB · LoRA |
 | Qualidade e entrega | Git · GitHub Actions · MSTest · xUnit · pytest · Vitest · Playwright · Netlify · Cloudflare Pages |
 
-## Metodologia de desenvolvimento
+## Princípios de desenvolvimento
 
-Utilizo intensivamente ferramentas e agentes de IA como apoio ao planejamento, à implementação, aos testes e à revisão técnica. Coordeno essas etapas por meio de especificações, critérios de aceitação, divisão de responsabilidades entre agentes e revisão cruzada das entregas.
-
-Minha abordagem prioriza a compreensão das soluções, a rastreabilidade das decisões e a validação dos resultados. Estou aprofundando continuamente meus conhecimentos técnicos sobre os sistemas e as tecnologias utilizados.
+Priorizo a análise de requisitos, a organização do código, a revisão técnica e a validação dos resultados. Busco aprofundar continuamente meus conhecimentos e manter as decisões de cada projeto rastreáveis.
 
 ## Soluções web — G&S Linq
 
