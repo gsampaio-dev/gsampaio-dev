@@ -44,18 +44,6 @@ Documento as evidências, o escopo das validações e as limitações nos respec
 
 Priorizo a análise de requisitos, a organização do código, a revisão técnica e a validação dos resultados. Busco aprofundar continuamente meus conhecimentos e manter as decisões de cada projeto rastreáveis.
 
-## Soluções web — G&S Linq
-
-[Portfólio técnico e visual](https://github.com/gsampaio-dev/GSLinq-Web-Portfolio) · Seis demonstrações com marcas fictícias, destinadas a apresentar possibilidades de soluções comerciais.
-
-| Projeto | Demonstração |
-| --- | --- |
-| Avéola — Odontologia | [Acessar site](https://aveola-odontologia.netlify.app/) |
-| Nótera — Odontologia | [Acessar site](https://notera-odontologia.netlify.app/) |
-| AURA — Eventos e DJs | [Acessar site](https://gs-linq-aura-dj-demo.netlify.app/) |
-| Amora Vet — Veterinária e pet shop | [Acessar site](https://amoravet.pages.dev/) |
-| EIXO — Moda e comércio | [Acessar site](https://eixo-gslinq.netlify.app/) |
-| Lume Premium — Confeitaria | [Acessar site](https://gs-linq-lume-premium.netlify.app/) |
 
 ---
 
