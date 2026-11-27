@@ -1,20 +1,35 @@
-<p align="center"><img src="./assets/profile-header.svg" alt="Guilherme Sampaio — Desenvolvimento de software, automação, dados e web" width="100%"/></p>
+<p align="center"><img src="./assets/profile-header.svg" alt="Guilherme Sampaio — Desenvolvimento de software e automação de processos" width="100%"/></p>
 
 ## Sobre mim
 
-Estudante de Ciência da Computação, com atuação prática no desenvolvimento de soluções tecnológicas sob demanda. Trabalho a partir das necessidades de cada projeto, buscando transformar processos manuais e problemas de negócio em sistemas, automações e interfaces úteis.
+Estudante de Ciência da Computação, com atuação prática em projetos independentes de desenvolvimento de software e automação de processos.
 
-Tenho interesse em oportunidades de desenvolvimento de software, automação, engenharia de dados, desenvolvimento web e inteligência artificial aplicada.
+Meu trabalho parte da identificação de ineficiências e necessidades reais: investigo o problema, estudo alternativas, defino requisitos e desenvolvo soluções adequadas a cada contexto. Os projetos envolvem aplicações desktop e web, integração de sistemas e processamento de dados.
+
+Tenho interesse em prestação de serviços por projeto e oportunidades de estágio em desenvolvimento de software e automação.
+
+## Projetos em destaque
+
+| Projeto | Solução e evidências |
+| --- | --- |
+| [TarifaSync](https://github.com/gsampaio-dev/TarifaSync-Showcase) | Automação de consulta, download e organização de faturas de energia, com prevenção de duplicatas. Versão 1.0.5 empacotada; 517 testes aprovados na auditoria local. |
+| [PontoSync](https://github.com/gsampaio-dev/PontoSync-Showcase) | Motor de processamento de jornadas, regras de domínio, registros imutáveis e configurações versionadas. Persistência PostgreSQL parcialmente integrada; interface web no roadmap. |
+| [Rental Statement ETL](https://github.com/gsampaio-dev/rental-statement-etl) | Extração de dados de PDFs com OCR, classificação, validação, rastreabilidade e exportação para Excel. Versão 0.3.0; 64 testes locais e CI aprovado. Código-fonte público. |
+| [MediaSystems](https://github.com/gsampaio-dev/MediaSystems-Showcase) | VCR Pro (desktop) e Media Archive (web): processamento de mídia, filas persistentes, validação de arquivos, ingestão HTTP idempotente e catálogo pesquisável. Auditoria local: 918 e 132 testes aprovados, respectivamente; seis verificações HTTP em loopback. Integração externa completa ainda não homologada. |
+| [GSLinq Web Portfolio](https://github.com/gsampaio-dev/GSLinq-Web-Portfolio) | Seis demonstrações comerciais em cinco segmentos, com componentes reutilizáveis, catálogos, formulários, responsividade e documentação técnica. |
+| [Legenda Local](https://github.com/gsampaio-dev/LegendaLocal-Showcase) | Projeto experimental de tradução de legendas no Windows, com processamento textual e inferência local de modelos. 166 testes no ambiente configurado; tradução ao vivo no overlay ainda não revalidada. |
+
+As evidências, o escopo das validações e as limitações de cada projeto estão documentados nos respectivos repositórios. A maioria dos códigos-fonte permanece privada.
 
 ## Áreas de atuação
 
-| Área | Experiência em projetos |
+| Área | Aplicação nos projetos |
 | --- | --- |
-| Desenvolvimento de software | Aplicações desktop e web, regras de negócio, APIs e persistência |
-| Automação | Integração de sistemas, processamento de documentos e rotinas operacionais |
-| Engenharia de dados | ETL, OCR, normalização, validação e exportação de dados |
-| Desenvolvimento web | Interfaces responsivas, sites comerciais, acessibilidade e publicação |
-| IA aplicada e NLP | Tradução automática, inferência local, reconhecimento de fala e experimentação com ajuste de modelos |
+| Desenvolvimento de software | Aplicações desktop e web, APIs, regras de negócio e persistência |
+| Automação de processos | Rotinas operacionais, documentos, filas e integração de sistemas |
+| Processamento de dados | ETL, OCR, normalização, validação e exportação |
+| Soluções web | Interfaces responsivas, catálogos e fluxos comerciais |
+| IA aplicada | Tradução automática, inferência local e experimentação com ajuste de modelos |
 
 ## Tecnologias utilizadas em projetos
 
@@ -23,45 +38,19 @@ Tenho interesse em oportunidades de desenvolvimento de software, automação, en
 | Linguagens | Python · C# · TypeScript · JavaScript · SQL |
 | Software e backend | .NET · ASP.NET Core · Node.js · WPF · Tkinter |
 | Web | Astro · Razor Pages · HTML · CSS |
-| Dados e automação | PostgreSQL · SQLite · EF Core · Tesseract OCR · Selenium · openpyxl · pdfplumber |
-| IA e processamento de linguagem | CTranslate2 · SentencePiece · faster-whisper · NLLB · LoRA |
-| Qualidade e entrega | Git · GitHub Actions · xUnit · Vitest · Playwright · Netlify · Cloudflare Pages |
+| Dados e automação | PostgreSQL · SQLite · FTS5 · EF Core · Tesseract OCR · Selenium · openpyxl · pdfplumber · FFmpeg · FFprobe |
+| IA aplicada | CTranslate2 · SentencePiece · faster-whisper · NLLB · LoRA |
+| Qualidade e entrega | Git · GitHub Actions · MSTest · xUnit · pytest · Vitest · Playwright · Netlify · Cloudflare Pages |
 
-## Projetos em destaque
+## Metodologia de desenvolvimento
 
-### [TarifaSync](https://github.com/gsampaio-dev/TarifaSync-Showcase)
+Utilizo intensivamente ferramentas e agentes de IA como apoio ao planejamento, à implementação, aos testes e à revisão técnica. Coordeno essas etapas por meio de especificações, critérios de aceitação, divisão de responsabilidades entre agentes e revisão cruzada das entregas.
 
-Aplicação desktop para centralizar a consulta, verificação, download e organização de faturas de energia de múltiplas unidades consumidoras. Inclui prevenção de duplicatas e testes automatizados.
-
-**Stack:** C# · .NET Framework 4.8 · WPF · Selenium · MSTest  
-**Status:** versão 1.0.5 tagueada e empacotada; 517/517 testes aprovados na auditoria local, com build sem erros ou avisos. Showcase público atualizado.
-
-### [Extrator de demonstrativos de aluguel](https://github.com/gsampaio-dev/rental-statement-etl)
-
-Pipeline local de extração de dados de PDFs digitais e digitalizados, com OCR, classificação determinística, validação, rastreabilidade e exportação para Excel.
-
-**Stack:** Python · Tkinter · Tesseract OCR · pdfplumber · openpyxl · PyInstaller  
-**Status:** versão 0.3.0 publicada, com interface redesenhada, 64/64 testes aprovados localmente e CI aprovado. Código-fonte e demonstração públicos.
-
-### [PontoSync](https://github.com/gsampaio-dev/PontoSync-Showcase) — em desenvolvimento
-
-Motor de processamento de jornadas e registros de ponto, com modelagem de domínio, registros imutáveis, configurações versionadas, tratamento de inconsistências e persistência factual em PostgreSQL parcialmente integrada.
-
-**Stack:** TypeScript · Node.js · PostgreSQL · Vitest  
-**Status:** motor de domínio implementado; persistência em desenvolvimento e showcase técnico público. Interface web ainda no roadmap.
-
-### [Legenda Local](https://github.com/gsampaio-dev/LegendaLocal-Showcase) — em desenvolvimento
-
-Projeto pessoal experimental para tradução de legendas em português brasileiro no Windows. Integra leitura de transcrições por UI Automation, estabilização de texto, inferência local de modelos de tradução e ajuste experimental por LoRA.
-
-**Stack:** Python · Tkinter · CTranslate2 · SentencePiece · NLLB · faster-whisper  
-**Status:** showcase público; 166 testes aprovados no ambiente local configurado. Tradução ao vivo no overlay ainda não revalidada.
+Minha abordagem prioriza a compreensão das soluções, a rastreabilidade das decisões e a validação dos resultados. Estou aprofundando continuamente meus conhecimentos técnicos sobre os sistemas e as tecnologias utilizados.
 
 ## Soluções web — G&S Linq
 
-### [GSLinq Web Portfolio](https://github.com/gsampaio-dev/GSLinq-Web-Portfolio)
-
-Seis demonstrações comerciais independentes, desenvolvidas para necessidades de cinco segmentos de negócio: apresentação de serviços, qualificação de contatos, catálogos e preparação de pedidos.
+[Portfólio técnico e visual](https://github.com/gsampaio-dev/GSLinq-Web-Portfolio) · Seis demonstrações com marcas fictícias, destinadas a apresentar possibilidades de soluções comerciais.
 
 | Projeto | Demonstração |
 | --- | --- |
@@ -71,18 +60,6 @@ Seis demonstrações comerciais independentes, desenvolvidas para necessidades d
 | Amora Vet — Veterinária e pet shop | [Acessar site](https://amoravet.pages.dev/) |
 | EIXO — Moda e comércio | [Acessar site](https://eixo-gslinq.netlify.app/) |
 | Lume Premium — Confeitaria | [Acessar site](https://gs-linq-lume-premium.netlify.app/) |
-
-**Stack:** Astro · TypeScript · JavaScript · HTML · CSS · Playwright · Netlify · Cloudflare Pages  
-**Status:** portfólio público com documentação técnica e 24 capturas reais. Os seis códigos-fonte permanecem privados.
-
-As demonstrações utilizam marcas fictícias e não representam serviços ativos de terceiros.
-
-## Princípios de desenvolvimento
-
-- Entender o problema antes de implementar a solução.
-- Validar dados e preservar a rastreabilidade.
-- Priorizar código organizado, testes e manutenção.
-- Automatizar tarefas repetitivas sem perder o controle sobre o processo.
 
 ---
 
