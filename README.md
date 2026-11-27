@@ -6,8 +6,6 @@ Sou estudante de Ciência da Computação, com atuação prática em projetos in
 
 Meu trabalho parte da identificação de ineficiências e necessidades reais: investigo o problema, estudo alternativas, defino requisitos e desenvolvo soluções adequadas a cada contexto. Os projetos envolvem aplicações desktop e web, integração de sistemas e processamento de dados.
 
-Tenho interesse em prestação de serviços por projeto e oportunidades de estágio em desenvolvimento de software e automação.
-
 ## Projetos em destaque
 
 | Projeto | Solução e evidências |
